@@ -448,7 +448,7 @@ cp {
 
 /* Publication entries */
 :root{
-  --publication-font-size: 14.5px;
+  --publication-font-size: 14px;
   --publication-mobile-font-size: 14px;
   --publication-button-font-size: 12px;
   --publication-bibtex-font-size: 12px;
@@ -456,6 +456,7 @@ cp {
 
 #layout-content > ol > li{
   margin-bottom: 0.55em;
+  font-size: var(--publication-font-size);
 }
 
 #layout-content > ol > li > p{
